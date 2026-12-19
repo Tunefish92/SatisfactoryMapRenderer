@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.7 – 2026-12-19
+
+* Tested with Satisfactory 1.2.5.3 (build 588266): its saves (still save version 60) are read in full, and
+  dedicated servers running it count as supported. Tested with new sessions of a dedicated server, with the
+  game's own resource nodes and with random ones, not yet with a large factory.
+* The game data that comes with the image is still the one of 1.2.4.1. The game's patch notes since then list no
+  new items or buildings, only small fixes to terrain and water.
+
 ## 0.2.6 – 2026-10-28
 
 * Resource nodes of sessions with game modes (1.2+): with random nodes, resource-rich distributions or another
