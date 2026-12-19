@@ -75,5 +75,5 @@ and the data is exported from it once into the data folder.
 The container speaks plain HTTP on port 8080. To reach it from the internet, put it behind a reverse
 proxy that adds HTTPS, so the admin password is not sent unencrypted.
 
-Reads saves from Update 5 up to 1.2.4.1. Not affiliated with or endorsed by Coffee Stain Studios; the game's icons
+Reads saves from Update 5 up to 1.2.5.3. Not affiliated with or endorsed by Coffee Stain Studios; the game's icons
 and map included in the image are their property.
